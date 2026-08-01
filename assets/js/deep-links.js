@@ -86,7 +86,6 @@ function getMarketplaceLink(marketplace) {
 
         jiomart: "https://jiomart.openinapp.link/ivaara",
 
-        limeroad: "https://limeroad.openinapp.link/ivaara/",
         limeroad: "https://www.limeroad.com/myaccount/orders",
 
         etsy: "https://openinapp.link/bx90m",
